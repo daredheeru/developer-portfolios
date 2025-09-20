@@ -1002,6 +1002,7 @@ Hopefully this repo can serve as a source of inspiration for your portfolio!
 - [Rahul Sawant](http://raalzz.com)
 - [Raj Aryan](https://rajxryan.vercel.app)
 - [Raj Chhalotrte](https://raj-portfolio101.netlify.app)
+- [Raj Bolamala](https://github.com/daredheeru) [Backend Engineer - Golang]
 - [Rajan Bhattarai](https://cdrrazan.com)
 - [Rajekevin](https://rajekevin.fr)
 - [Rakibul Islam](https://rakibul-islam-hasib.web.app)
